@@ -1,6 +1,6 @@
 # Proof of copying: 3 of 3 opens follow the trader ✅
 
-Checked **Nov 30 2026, 14:20 UTC** by GitHub Actions (https://github.com/jeevansongmy-spec/mrcopytrading-safety/actions/runs/46437815147), from Hyperliquid's public record only (no MrCopyTrading server).
+Checked **Dec 1 2026, 21:54 UTC** by GitHub Actions (https://github.com/jeevansongmy-spec/mrcopytrading-safety/actions/runs/46754008937), from Hyperliquid's public record only (no MrCopyTrading server).
 Last 7 days, our own test copy wallets. Every trade our engine opened or added must follow the copied trader on the
 same coin and side: the trader traded it first, or held it at that moment (a copy takes the trader's open positions when it
 starts). Closes are always allowed.
@@ -21,5 +21,6 @@ No trades in this window.
 | 2026-11-29 21:55 | HYPE | Close Long | 0.17 @ 63.626 | [tx](https://app.hyperliquid.xyz/explorer/tx/0x0dd3fcf9a26bd1e00f4d0449e29b2d02024d00df3d6ef0b2b19ca84c616fabca) | 0x720c…f4af Close Long 2 s before [tx](https://app.hyperliquid.xyz/explorer/tx/0xb6ae14999faf0bccb8270449e29b0d0205e1007f3aa22a9e5a76bfec5ea2e5b7) |
 | 2026-11-29 21:57 | HYPE | Close Long | 0.22 @ 63.662 | [tx](https://app.hyperliquid.xyz/explorer/tx/0x0f68e4f70b3c111910e20449e2a31a02010100dca63f2febb3319049ca3feb03) | 0x720c…f4af Close Long 1 s before [tx](https://app.hyperliquid.xyz/explorer/tx/0x96f5ab19e53cc801986f0449e2a31002015300ff803fe6d33abe566ca430a1ec) |
 | 2026-11-29 21:57 | HYPE | Close Long | 0.08 @ 63.702 | [tx](https://app.hyperliquid.xyz/explorer/tx/0x25ef1bc8741d27b327680449e2a33e02010b00ae0f104685c9b7c71b3311019d) | 0x720c…f4af Close Long 3 s before [tx](https://app.hyperliquid.xyz/explorer/tx/0x96f5ab19e53cc801986f0449e2a31002015300ff803fe6d33abe566ca430a1ec) |
+| 2026-12-01 10:04 | xyz:NVDA | Close Long | 0.07 @ 156.87 | [tx](https://app.hyperliquid.xyz/explorer/tx/0x5ad6e6705e90e8375c500449fe98c10205240055f9940709fe9f91c31d94c221) | close (the trader closed, a stop, or a stop-loss: always allowed) |
 
 The check itself: [proof-of-copy.mjs](proof-of-copy.mjs) · schedule: [.github/workflows/proof-of-copy.yml](.github/workflows/proof-of-copy.yml)
