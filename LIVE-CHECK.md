@@ -1,6 +1,6 @@
 # Live check: PASS ✅
 
-Checked **Dec 1 2026, 02:29 UTC** by GitHub Actions (https://github.com/jeevansongmy-spec/mrcopytrading-safety/actions/runs/46561351352).
+Checked **Dec 2 2026, 02:55 UTC** by GitHub Actions (https://github.com/jeevansongmy-spec/mrcopytrading-safety/actions/runs/46798636586).
 Downloaded 328 JavaScript files (14.7 MB) from the live https://mrcopytrading.com
 and compared every Hyperliquid message it can ask you to sign with the code published in [site/](site/).
 
