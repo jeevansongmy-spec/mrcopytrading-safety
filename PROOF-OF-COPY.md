@@ -1,6 +1,6 @@
-# Proof of copying: 3 of 3 opens follow the trader ✅
+# Proof of copying: 4 of 4 opens follow the trader ✅
 
-Checked **Dec 3 2026, 03:02 UTC** by GitHub Actions (https://github.com/jeevansongmy-spec/mrcopytrading-safety/actions/runs/47024474910), from Hyperliquid's public record only (no MrCopyTrading server).
+Checked **Dec 4 2026, 04:45 UTC** by GitHub Actions (https://github.com/jeevansongmy-spec/mrcopytrading-safety/actions/runs/47268824392), from Hyperliquid's public record only (no MrCopyTrading server).
 Last 7 days, our own test copy wallets. Every trade our engine opened or added must follow the copied trader on the
 same coin and side: the trader traded it first, or held it at that moment (a copy takes the trader's open positions when it
 starts). Closes are always allowed.
@@ -22,5 +22,7 @@ No trades in this window.
 | 2026-11-29 21:57 | HYPE | Close Long | 0.22 @ 63.662 | [tx](https://app.hyperliquid.xyz/explorer/tx/0x0f68e4f70b3c111910e20449e2a31a02010100dca63f2febb3319049ca3feb03) | 0x720c…f4af Close Long 1 s before [tx](https://app.hyperliquid.xyz/explorer/tx/0x96f5ab19e53cc801986f0449e2a31002015300ff803fe6d33abe566ca430a1ec) |
 | 2026-11-29 21:57 | HYPE | Close Long | 0.08 @ 63.702 | [tx](https://app.hyperliquid.xyz/explorer/tx/0x25ef1bc8741d27b327680449e2a33e02010b00ae0f104685c9b7c71b3311019d) | 0x720c…f4af Close Long 3 s before [tx](https://app.hyperliquid.xyz/explorer/tx/0x96f5ab19e53cc801986f0449e2a31002015300ff803fe6d33abe566ca430a1ec) |
 | 2026-12-01 10:04 | xyz:NVDA | Close Long | 0.07 @ 156.87 | [tx](https://app.hyperliquid.xyz/explorer/tx/0x5ad6e6705e90e8375c500449fe98c10205240055f9940709fe9f91c31d94c221) | close (the trader closed, a stop, or a stop-loss: always allowed) |
+| 2026-12-03 20:04 | BTC | Open Long | 0.00034 @ 51257.0 | [tx](https://app.hyperliquid.xyz/explorer/tx/0xd38c519579730fb4d506044a2b8c5b020d80007b14762e867754fce83876e99f) | 0x720c…f4af Open Long 4 s before [tx](https://app.hyperliquid.xyz/explorer/tx/0x2068c021e024a4e421e2044a2b8c27020c2700077b27c3b6c4316b749f287ece) |
+| 2026-12-03 20:21 | BTC | Close Long | 0.00034 @ 52316.0 | [tx](https://app.hyperliquid.xyz/explorer/tx/0xf79048d49211753ef90a044a2bc7a0020c8100ba2d1494119b58f42751154f29) | 0x720c…f4af Close Long 3 s before [tx](https://app.hyperliquid.xyz/explorer/tx/0xfb45f72c9a1a2927fcbf044a2bc774020edd0012351d47fa9f0ea27f591e0312) |
 
 The check itself: [proof-of-copy.mjs](proof-of-copy.mjs) · schedule: [.github/workflows/proof-of-copy.yml](.github/workflows/proof-of-copy.yml)
