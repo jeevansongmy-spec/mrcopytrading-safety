@@ -1,6 +1,6 @@
 # Proof of copying: no opens in this window
 
-Checked **Jan 1 2027, 11:46 UTC** by GitHub Actions (https://github.com/jeevansongmy-spec/mrcopytrading-safety/actions/runs/53133930732), from Hyperliquid's public record only (no MrCopyTrading server).
+Checked **Jan 2 2027, 10:45 UTC** by GitHub Actions (https://github.com/jeevansongmy-spec/mrcopytrading-safety/actions/runs/53286443471), from Hyperliquid's public record only (no MrCopyTrading server).
 Last 7 days, our own test copy wallets. Every trade our engine opened or added must follow the copied trader on the
 same coin and side: the trader traded it first, or held it at that moment (a copy takes the trader's open positions when it
 starts). Closes are always allowed.
